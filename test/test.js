@@ -5,6 +5,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'fs';
 
+// Contract tests for half-edge index -> dual adjacency (public index/-1 convention).
+import './halfedge-dual.test.js';
+
 function loadJSON(path) {
     return JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'));
 }
